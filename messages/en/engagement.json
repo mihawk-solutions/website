@@ -1,0 +1,19 @@
+{
+  "plans": {
+    "custom-build": {
+      "tag": "project",
+      "title": "Custom build",
+      "description": "A scoped website, app or system with a fixed plan and timeline."
+    },
+    "monthly-care": {
+      "tag": "retainer",
+      "title": "Monthly care",
+      "description": "Hosting, updates, fixes and ongoing features on one monthly plan."
+    },
+    "subscription": {
+      "tag": "saas",
+      "title": "Subscription",
+      "description": "Start today with Mihawk Dental or Mihawk Inventory — no build needed."
+    }
+  }
+}

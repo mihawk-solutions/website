@@ -1,0 +1,17 @@
+{
+  "homeLabel": "Mihawk Solutions — home",
+  "mainNavLabel": "Main navigation",
+  "mobileNavLabel": "Mobile navigation",
+  "languageLabel": "Language",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "skipLink": "Skip to content",
+  "cta": "Start a project",
+  "nav": {
+    "services": "Services",
+    "products": "Products",
+    "work": "Work",
+    "process": "Process",
+    "faq": "FAQ"
+  }
+}

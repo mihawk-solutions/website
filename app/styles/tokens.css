@@ -1,0 +1,65 @@
+/* Design tokens — Concept 6 "Software House" (see design/mihawk-concept-6/DESIGN-NOTES.md).
+   `--color-*: initial` removes the default Tailwind palette so only these named colors exist. */
+@theme static {
+  --color-*: initial;
+
+  --color-navy: #0f1b2d;
+  --color-navy-deep: #0a1322;
+  --color-navy-soft: #142238;
+  --color-navy-soft-2: #1e2d47;
+  --color-navy-soft-3: #2e3d58;
+  --color-navy-edge: #45526a;
+  --color-navy-dot: #22324d;
+
+  --color-gold: #d9b653;
+  --color-gold-ink: #8a6a14;
+  --color-gold-ink-deep: #7a5c0e;
+
+  --color-ivory: #f6f4ee;
+  --color-sand: #ede9de;
+  --color-paper: #ffffff;
+  --color-line: #e2ddd0;
+  --color-line-strong: #cfc8b6;
+
+  --color-slate: #4a5468;
+  --color-mist: #c9cfda;
+  --color-mist-dim: #9aa3b5;
+
+  --color-mint: #a8d5ba;
+  --color-danger: #b3261e;
+  --color-success: #1e6b43;
+
+  --container-page: 80rem;
+  --container-narrow: 57.5rem;
+
+  --text-display: clamp(2.875rem, 6.4vw, 5.75rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-display--font-weight: 800;
+
+  --text-heading: clamp(2.125rem, 4vw, 3.5rem);
+  --text-heading--line-height: 1.06;
+  --text-heading--letter-spacing: -0.03em;
+  --text-heading--font-weight: 800;
+
+  --shadow-lift: 0 22px 40px -24px color-mix(in srgb, var(--color-navy) 45%, transparent);
+  --shadow-float: 0 20px 40px -20px color-mix(in srgb, var(--color-navy-deep) 50%, transparent);
+  --shadow-window: 0 40px 80px -30px color-mix(in srgb, var(--color-navy-deep) 60%, transparent);
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-blink: blink 1s steps(1) infinite;
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+/* Fonts are registered with next/font in config/fonts.ts and exposed as CSS variables. */
+@theme inline {
+  --font-sans: var(--font-manrope), var(--font-arabic), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), var(--font-arabic), ui-monospace, monospace;
+  --font-accent: var(--font-cormorant), var(--font-arabic), Georgia, serif;
+}

@@ -1,0 +1,17 @@
+{
+  "homeLabel": "Mihawk Solutions — الصفحة الرئيسية",
+  "mainNavLabel": "التنقل الرئيسي",
+  "mobileNavLabel": "قائمة التنقل للجوال",
+  "languageLabel": "اللغة",
+  "openMenu": "فتح القائمة",
+  "closeMenu": "إغلاق القائمة",
+  "skipLink": "تخطَّ إلى المحتوى",
+  "cta": "ابدأ مشروعك",
+  "nav": {
+    "services": "الخدمات",
+    "products": "المنتجات",
+    "work": "أعمالنا",
+    "process": "آلية العمل",
+    "faq": "الأسئلة الشائعة"
+  }
+}

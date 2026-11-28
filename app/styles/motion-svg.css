@@ -1,0 +1,89 @@
+/* SVG motion for the hero: lines that draw themselves, the end dot, and the arcs drifting outward.
+   Pure CSS (the hero is above the fold and must not wait for JavaScript); all of it is off under
+   prefers-reduced-motion. See also motion.css. */
+
+/* Stroke drawing for SVG paths that carry pathLength="1" (underline, arcs, check mark). */
+/* The element is transparent until the first instant of the draw, so a round line cap does not show as a
+   dot at the start of the path while it waits for its delay. */
+@keyframes draw-stroke {
+  from {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+
+  1% {
+    opacity: 1;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@utility draw-stroke {
+  stroke-dasharray: 1;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: draw-stroke var(--draw-duration, 1.2s) var(--ease-premium) both;
+    animation-delay: calc(var(--i, 0) * 120ms);
+  }
+}
+
+/* Outward flow for the hero arcs. The three arcs are wrapped in ONE group and move together, so the gaps
+   between them never change and they cannot cross or fall out of step (a shared scale keeps non-crossing
+   curves non-crossing). They curve around a point near the bottom-right of their SVG (the corner), so
+   scaling the set up from that point moves it away from the corner: it fades in close to the corner,
+   drifts outward at a constant, calm speed and fades out. The negative delay starts the loop at 40 %, where
+   the set is at rest size and fully visible, so it flows on from the draw-in with no jump. */
+@keyframes arc-flow {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+@utility arc-flow {
+  transform-box: view-box;
+  transform-origin: 95% 95%;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: arc-flow var(--flow-duration, 12s) linear infinite;
+    animation-delay: calc(var(--flow-duration, 12s) * -0.4);
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@utility pop-in {
+  transform-box: fill-box;
+  transform-origin: center;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: pop-in 0.4s var(--ease-premium) both;
+    animation-delay: calc(var(--i, 0) * 120ms);
+  }
+}

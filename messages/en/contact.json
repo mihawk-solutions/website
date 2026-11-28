@@ -1,0 +1,30 @@
+{
+  "title": "Have a project in mind? Let’s build it.",
+  "subtitle": "Free consultation · reply within one business day.",
+  "whatsappLabel": "Chat on WhatsApp",
+  "detailsLabel": "Contact details",
+  "formLabel": "Contact form",
+  "labels": {
+    "name": "Name",
+    "email": "Email",
+    "projectTypes": "Project type",
+    "message": "Tell us more"
+  },
+  "projectTypes": {
+    "placeholder": "Select one or more",
+    "addMore": "Add more",
+    "selectedLabel": "Selected project types",
+    "remove": "Remove {label}",
+    "options": {
+      "web": "Web application",
+      "mobile": "Mobile app",
+      "desktop": "Desktop application",
+      "saas": "SaaS platform",
+      "other": "Other"
+    }
+  },
+  "submit": "Send message",
+  "submitting": "Sending…",
+  "success": "Thank you! Your message has been sent — we’ll reply within one business day.",
+  "error": "Sorry, we couldn’t send your message. Please email or WhatsApp us instead."
+}

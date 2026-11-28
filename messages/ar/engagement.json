@@ -1,0 +1,19 @@
+{
+  "plans": {
+    "custom-build": {
+      "tag": "مشروع",
+      "title": "تطوير مخصّص",
+      "description": "موقع أو تطبيق أو نظام محدّد النطاق بخطة وجدول زمني ثابتين."
+    },
+    "monthly-care": {
+      "tag": "اشتراك شهري",
+      "title": "رعاية شهرية",
+      "description": "الاستضافة والتحديثات والإصلاحات والميزات المستمرة ضمن خطة شهرية واحدة."
+    },
+    "subscription": {
+      "tag": "SaaS",
+      "title": "اشتراك",
+      "description": "ابدأ اليوم مع Mihawk Dental أو Mihawk Inventory — دون الحاجة إلى بناء."
+    }
+  }
+}

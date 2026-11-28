@@ -14,11 +14,36 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result (it redirects to `/en` or `/ar`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the page by modifying `features/home/HomePage.tsx` (rendered by `app/[locale]/page.tsx`). The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to self-host Manrope, JetBrains Mono, Cormorant Garamond and Cairo for Arabic (see `config/fonts.ts`).
+
+## Mihawk Solutions homepage
+
+The homepage implements the approved "Concept 6 — Software House" design (`design/mihawk-concept-6/`) in **English and Arabic** (`/en`, `/ar`, next-intl; Arabic is right-to-left).
+
+| Where | What |
+|---|---|
+| `app/[locale]/` | route, layout (`<html lang dir>`), metadata, 404; global styles in `app/` (`app/styles/tokens.css` holds the named color tokens) |
+| `services/i18n/`, `proxy.ts` | next-intl routing, locale-aware navigation, request config; the proxy redirects `/` to `/en` or `/ar` |
+| `messages/<locale>/` | all UI text, one JSON file per namespace (`en`, `ar`) |
+| `features/home/` | page composition, section components, structural content in `data/`, hooks, utils |
+| `components/ui/` | shared building blocks (Section, buttons, cut-corner card, gold arcs, media placeholder, logo) |
+| `Types/` | global types; API request/response types are in `Types/modules/api.ts` |
+| `docs/home/` | documentation and the manual QA guide |
+| `test/` | all tests (see `test/README.md`) |
+
+Owner-editable content (email, phone (empty for now: no phone line or WhatsApp button), product screenshots, and per language the address, hours, payment terms and case studies) lives in one file: `features/home/data/owner-content.ts`. To change page text edit both `messages/en/*.json` and `messages/ar/*.json`.
+
+Environment variables (copy `.env.example` to `.env.local`; see `docs/home/endpoints.md`): `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a sender on a domain verified in Resend) and `CONTACT_TO_EMAIL` make the contact form send email (server only, never `NEXT_PUBLIC_`); optional `NEXT_PUBLIC_SITE_URL` (canonical origin) and `NEXT_PUBLIC_CONTACT_ENDPOINT` (post the form to a different API).
+
+```bash
+npm test               # unit + integration tests (Vitest)
+npm run test:e2e       # Playwright
+npm run lint
+```
 
 ## Learn More
 

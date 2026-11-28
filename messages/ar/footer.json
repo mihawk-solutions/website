@@ -1,0 +1,29 @@
+{
+  "tagline": "// رؤية حادّة. حلول ذكية.",
+  "copyright": "© {year} {name}. جميع الحقوق محفوظة.",
+  "columns": {
+    "services": {
+      "title": "الخدمات",
+      "links": {
+        "web-mobile": "الويب والجوال",
+        "erp-crm": "ERP وCRM",
+        "cloud-support": "السحابة والدعم"
+      }
+    },
+    "products": {
+      "title": "المنتجات",
+      "links": {
+        "dental": "Mihawk Dental",
+        "inventory": "Mihawk Inventory"
+      }
+    },
+    "company": {
+      "title": "الشركة",
+      "links": {
+        "work": "أعمالنا",
+        "process": "آلية العمل",
+        "contact": "تواصل معنا"
+      }
+    }
+  }
+}
