@@ -1,0 +1,28 @@
+{
+  "items": {
+    "web": {
+      "title": "Web applications",
+      "description": "Portals, dashboards and e-commerce built for speed, SEO and scale."
+    },
+    "mobile": {
+      "title": "Mobile apps",
+      "description": "Cross-platform iOS and Android apps sharing one codebase with your web."
+    },
+    "systems": {
+      "title": "ERP & CRM",
+      "description": "Forms, workflows and records engineered around your operations."
+    },
+    "design": {
+      "title": "UI/UX design",
+      "description": "Clickable prototypes you approve before a line of code is written."
+    },
+    "cloud": {
+      "title": "Cloud & DevOps",
+      "description": "Managed servers, CI/CD pipelines, backups and monitoring."
+    },
+    "support": {
+      "title": "Maintenance & support",
+      "description": "Updates, fixes and new features on a clear monthly plan."
+    }
+  }
+}

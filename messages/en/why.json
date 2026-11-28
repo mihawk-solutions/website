@@ -1,0 +1,20 @@
+{
+  "pillars": {
+    "detail": {
+      "title": "See the detail",
+      "description": "Clean code, careful QA and interfaces polished to the pixel."
+    },
+    "big-picture": {
+      "title": "See the big picture",
+      "description": "Architecture that scales with your business, not against it."
+    },
+    "region": {
+      "title": "Built for the region",
+      "description": "Arabic & English, right-to-left layouts and local payments."
+    },
+    "team": {
+      "title": "One accountable team",
+      "description": "Design, code, hosting and support — one point of contact."
+    }
+  }
+}

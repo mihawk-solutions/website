@@ -1,0 +1,16 @@
+{
+  "items": {
+    "dental": {
+      "tag": "healthcare",
+      "description": "Appointments, patient records, treatment plans and billing for dental clinics."
+    },
+    "inventory": {
+      "tag": "operations",
+      "description": "Items, locations, stock movements and low-stock alerts for shops and warehouses."
+    }
+  },
+  "screenshotLabel": "[ screenshot ]",
+  "placeholderCaption": "{name} — placeholder",
+  "screenshotAlt": "{name} screenshot",
+  "visit": "{url} →"
+}

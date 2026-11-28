@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mihawk Solutions — Software House (Concept 6 reference)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F4EE}
+a{color:#0F1B2D}a:hover{color:#8A6A14}
+.hn a{color:#0F1B2D;text-decoration:none;font-weight:600}.hn a:hover{color:#8A6A14}
+.cd{transition:transform .3s ease,box-shadow .3s ease}.cd:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(15,27,45,.45)}
+.h1{font-size:clamp(46px,6.4cqw,92px)}.h2{font-size:clamp(34px,4cqw,56px)}
+.mb{display:none}
+@container (max-width: 860px){.hn{display:none!important}.mb{display:flex}.arcs{opacity:.35}}
+@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes bl{50%{opacity:0}}.cur{animation:bl 1s steps(1) infinite}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details[open] .pl{transform:rotate(45deg)}.pl{transition:transform .3s ease}
+</style>
+</head>
+<body>
+<div style="container-type: inline-size; font-family: Manrope, system-ui, sans-serif; color: #0F1B2D; background: #F6F4EE; width: 100%">
+
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(246,244,238,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #E2DDD0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 12px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<img src="./assets/mihawk-logo-horizontal.png" alt="Mihawk Solutions" style="height: 52px; width: auto; display: block">
+<nav class="hn" style="display: flex; align-items: center; gap: 30px; font-size: 15px"><a href="#h-services">Services</a><a href="#h-products">Products</a><a href="#h-work">Work</a><a href="#h-process">Process</a><a href="#h-faq">FAQ</a></nav>
+<div class="hn" style="display: flex; align-items: center; gap: 14px">
+<div role="group" aria-label="Language" style="display: flex; border: 1px solid #CFC8B6; border-radius: 8px; overflow: hidden; font-size: 13px">
+<button type="button" aria-pressed="true" style="font: inherit; font-weight: 700; background: #0F1B2D; color: #F6F4EE; border: 0; padding: 9px 12px; cursor: pointer">EN</button>
+<button type="button" aria-pressed="false" style="font: inherit; font-size: 14px; background: transparent; color: #0F1B2D; border: 0; padding: 8px 12px; cursor: pointer">عربي</button>
+</div>
+<a href="#h-contact" style="background: #0F1B2D; color: #F6F4EE; padding: 13px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px">Start a project</a>
+</div>
+<button type="button" class="mb" aria-label="Open menu" style="width: 44px; height: 44px; align-items: center; justify-content: center; background: #0F1B2D; border: 0; border-radius: 10px; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</div>
+</header>
+
+<section style="position: relative; overflow: hidden; background: #0F1B2D; color: #F6F4EE">
+<div style="position: absolute; inset: 0; background-image: radial-gradient(#22324D 1.2px, transparent 1.2px); background-size: 28px 28px" aria-hidden="true"></div>
+<svg class="arcs" style="position: absolute; right: -180px; top: -120px; width: 900px; height: 900px" viewBox="0 0 900 900" fill="none" aria-hidden="true"><path d="M120 820C160 460 420 200 820 150" stroke="#D9B653" stroke-width="2"/><path d="M200 860C230 540 460 300 860 250" stroke="#D9B653" stroke-opacity=".55" stroke-width="1.5"/><path d="M290 900C310 630 510 410 900 360" stroke="#D9B653" stroke-opacity=".3" stroke-width="1"/><circle cx="820" cy="150" r="6" fill="#D9B653"/></svg>
+<div style="position: relative; max-width: 1280px; margin: 0 auto; padding: clamp(72px, 8cqw, 116px) 32px clamp(80px, 9cqw, 128px); display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #D9B653">// software house · alexandria, egypt</p>
+<h1 class="h1" style="margin: 0; font-weight: 800; line-height: 1.02; letter-spacing: -0.035em">We engineer software with a hawk’s <span style="position: relative; white-space: nowrap; color: #D9B653">precision.<svg style="position: absolute; left: 0; bottom: -14px; width: 100%; height: 18px" viewBox="0 0 300 18" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M2 14C80 2 210 2 298 10" stroke="#D9B653" stroke-width="3" stroke-linecap="round"/></svg></span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #C9CFDA; max-width: 560px">Custom web platforms, mobile apps and SaaS — designed, built, hosted and supported by one senior team that sees both the detail and the big picture.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 4px">
+<a href="#h-contact" style="background: #D9B653; color: #0F1B2D; padding: 17px 28px; border-radius: 10px; font-weight: 800; text-decoration: none; font-size: 16px">Book a free consultation →</a>
+<a href="#h-work" style="border: 1px solid #45526A; color: #F6F4EE; padding: 17px 28px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 16px">See our work</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9CFDA">
+<span style="border: 1px solid #2E3D58; border-radius: 999px; padding: 7px 14px">Web</span><span style="border: 1px solid #2E3D58; border-radius: 999px; padding: 7px 14px">Mobile</span><span style="border: 1px solid #2E3D58; border-radius: 999px; padding: 7px 14px">SaaS</span><span style="border: 1px solid #2E3D58; border-radius: 999px; padding: 7px 14px">ERP / CRM</span><span style="border: 1px solid #2E3D58; border-radius: 999px; padding: 7px 14px">Cloud</span>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; position: relative; padding: 24px 0 40px">
+<div style="background: #0A1322; border: 1px solid #2A3852; border-radius: 16px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6); overflow: hidden">
+<div style="display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #1E2A40"><span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4864"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4864"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #D9B653"></span><span style="margin-left: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA3B5">mihawk.config.ts</span></div>
+<pre style="margin: 0; padding: 24px 26px; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.85; color: #C9CFDA; white-space: pre-wrap"><span style="color: #9AA3B5">// your next product, defined</span>
+<span style="color: #D9B653">export const</span> project = {
+  client: <span style="color: #A8D5BA">"you"</span>,
+  platforms: [<span style="color: #A8D5BA">"web"</span>, <span style="color: #A8D5BA">"ios"</span>, <span style="color: #A8D5BA">"android"</span>],
+  languages: [<span style="color: #A8D5BA">"en"</span>, <span style="color: #A8D5BA">"ar"</span>],
+  design: <span style="color: #A8D5BA">"pixel-perfect"</span>,
+  hosting: <span style="color: #A8D5BA">"managed"</span>,
+  support: <span style="color: #D9B653">true</span>,
+};<span class="cur" style="color: #D9B653">▍</span></pre>
+</div>
+<div style="position: absolute; left: -18px; bottom: 0; background: #F6F4EE; color: #0F1B2D; border-radius: 12px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; box-shadow: 0 20px 40px -20px rgba(0,0,0,.5)"><span style="width: 32px; height: 32px; border-radius: 50%; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span style="font-weight: 700; font-size: 14px">Deployed to production</span></div>
+<div style="position: absolute; right: -10px; top: 0; background: #D9B653; color: #0F1B2D; border-radius: 12px; padding: 12px 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; box-shadow: 0 20px 40px -20px rgba(0,0,0,.5)">RTL ready · عربي</div>
+</div>
+</div>
+</section>
+
+<section id="h-services" class="rv" style="max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<div style="max-width: 680px"><p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A6A14">01 — services</p><h2 class="h2" style="margin: 0; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em">Full-cycle software development, under one roof.</h2></div>
+<p style="margin: 0; max-width: 380px; font-size: 16px; line-height: 1.65; color: #4A5468">From the first workshop to production servers — no hand-offs between agencies.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">/web</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">Web applications</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Portals, dashboards and e-commerce built for speed, SEO and scale.</p></div>
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">/mobile</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">Mobile apps</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Cross-platform iOS and Android apps sharing one codebase with your web.</p></div>
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">/systems</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">ERP &amp; CRM</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Forms, workflows and records engineered around your operations.</p></div>
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">/design</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">UI/UX design</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Clickable prototypes you approve before a line of code is written.</p></div>
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #0F1B2D; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7z"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">/cloud</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">Cloud &amp; DevOps</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Managed servers, CI/CD pipelines, backups and monitoring.</p></div>
+<div class="cd" style="background: #0F1B2D; color: #F6F4EE; clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); padding: 32px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><span style="width: 50px; height: 50px; border-radius: 12px; background: #D9B653; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">/support</span></div><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800">Maintenance &amp; support</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CFDA">Updates, fixes and new features on a clear monthly plan.</p></div>
+</div>
+</section>
+
+<section style="background: #0F1B2D; color: #F6F4EE; position: relative; overflow: hidden">
+<svg style="position: absolute; left: -200px; bottom: -260px; width: 760px; height: 760px" viewBox="0 0 900 900" fill="none" aria-hidden="true"><path d="M120 820C160 460 420 200 820 150" stroke="#D9B653" stroke-opacity=".35" stroke-width="2"/><path d="M200 860C230 540 460 300 860 250" stroke="#D9B653" stroke-opacity=".2" stroke-width="1.5"/></svg>
+<div class="rv" style="position: relative; max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 0 1 380px; min-width: 0; display: flex; justify-content: center"><div style="width: 320px; max-width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; background: #F6F4EE; border: 6px solid #D9B653; display: flex; align-items: center; justify-content: center"><img src="./assets/mihawk-logo-vertical.png" alt="" style="width: 66%; height: auto"></div></div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #D9B653">02 — why mihawk</p>
+<h2 class="h2" style="margin: 0; font-weight: 800; line-height: 1.08; letter-spacing: -0.03em">Sharp vision. <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; color: #D9B653">Smart solutions.</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+<div style="border-top: 2px solid #D9B653; padding-top: 18px"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 800">See the detail</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CFDA">Clean code, careful QA and interfaces polished to the pixel.</p></div>
+<div style="border-top: 2px solid #D9B653; padding-top: 18px"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 800">See the big picture</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CFDA">Architecture that scales with your business, not against it.</p></div>
+<div style="border-top: 2px solid #D9B653; padding-top: 18px"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 800">Built for the region</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CFDA">Arabic &amp; English, right-to-left layouts and local payments.</p></div>
+<div style="border-top: 2px solid #D9B653; padding-top: 18px"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 800">One accountable team</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CFDA">Design, code, hosting and support — one point of contact.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="h-products" class="rv" style="max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A6A14">03 — products</p>
+<h2 class="h2" style="margin: 0 0 48px; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em; max-width: 720px">Our own SaaS — ready to use today.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px">
+<div class="cd" style="background: #0F1B2D; color: #F6F4EE; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div style="aspect-ratio: 16 / 9; margin: 20px 20px 0; border-radius: 12px; border: 1px dashed #45526A; background: #16243A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">[ screenshot ]</span><span style="font-size: 14px; color: #C9CFDA">Mihawk Dental — placeholder</span></div>
+<div style="padding: 32px 36px 36px; display: flex; flex-direction: column; gap: 14px"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.02em">Mihawk Dental</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #D9B653; color: #0F1B2D; padding: 5px 10px; border-radius: 6px">healthcare</span></div><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9CFDA">Appointments, patient records, treatment plans and billing for dental clinics.</p><a href="https://dental.mihawksolutions.com" style="color: #D9B653; font-weight: 700; text-decoration: none">dental.mihawksolutions.com →</a></div>
+</div>
+<div class="cd" style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div style="aspect-ratio: 16 / 9; margin: 20px 20px 0; border-radius: 12px; border: 1px dashed #CFC8B6; background: #F6F4EE; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8A6A14">[ screenshot ]</span><span style="font-size: 14px; color: #4A5468">Mihawk Inventory — placeholder</span></div>
+<div style="padding: 32px 36px 36px; display: flex; flex-direction: column; gap: 14px"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><h3 style="margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.02em">Mihawk Inventory</h3><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #0F1B2D; color: #F6F4EE; padding: 5px 10px; border-radius: 6px">operations</span></div><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5468">Items, locations, stock movements and low-stock alerts for shops and warehouses.</p><a href="https://inventory.mihawksolutions.com" style="color: #8A6A14; font-weight: 700; text-decoration: none">inventory.mihawksolutions.com →</a></div>
+</div>
+</div>
+</section>
+
+<section id="h-work" style="background: #EDE9DE">
+<div class="rv" style="max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 44px"><div><p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A6A14">04 — selected work</p><h2 class="h2" style="margin: 0; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em">Projects we’re proud of.</h2></div><a href="#h-contact" style="font-weight: 700; text-decoration: none">Discuss your project →</a></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article class="cd" style="background: #FFFFFF; border-radius: 18px; overflow: hidden"><div style="aspect-ratio: 4 / 3; background: #0F1B2D; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">[ project image ]</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A6A14">[CLIENT TYPE] · [YEAR]</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">[Project name]</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">[Challenge in one line.] [What we built and the result.]</p></div></article>
+<article class="cd" style="background: #FFFFFF; border-radius: 18px; overflow: hidden"><div style="aspect-ratio: 4 / 3; background: #D9B653; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #0F1B2D">[ project image ]</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A6A14">[CLIENT TYPE] · [YEAR]</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">[Project name]</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">[Challenge in one line.] [What we built and the result.]</p></div></article>
+<article class="cd" style="background: #FFFFFF; border-radius: 18px; overflow: hidden"><div style="aspect-ratio: 4 / 3; background: #1E2D47; display: flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">[ project image ]</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A6A14">[CLIENT TYPE] · [YEAR]</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">[Project name]</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">[Challenge in one line.] [What we built and the result.]</p></div></article>
+</div>
+</div>
+</section>
+
+<section id="h-process" class="rv" style="max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A6A14">05 — process</p>
+<h2 class="h2" style="margin: 0 0 52px; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em">From idea to production in four sprints of clarity.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #0F1B2D; color: #D9B653; font-family: 'JetBrains Mono', monospace; font-weight: 500; display: flex; align-items: center; justify-content: center">01</span><span style="flex: 1; height: 2px; background: linear-gradient(90deg, #D9B653, #E2DDD0)"></span></div><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">Discover</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Workshops to define goals, scope, timeline and budget.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #0F1B2D; color: #D9B653; font-family: 'JetBrains Mono', monospace; font-weight: 500; display: flex; align-items: center; justify-content: center">02</span><span style="flex: 1; height: 2px; background: linear-gradient(90deg, #D9B653, #E2DDD0)"></span></div><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">Design</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Wireframes and clickable prototypes approved by you.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #0F1B2D; color: #D9B653; font-family: 'JetBrains Mono', monospace; font-weight: 500; display: flex; align-items: center; justify-content: center">03</span><span style="flex: 1; height: 2px; background: linear-gradient(90deg, #D9B653, #E2DDD0)"></span></div><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">Develop</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Agile sprints with weekly demos and transparent progress.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #D9B653; color: #0F1B2D; font-family: 'JetBrains Mono', monospace; font-weight: 500; display: flex; align-items: center; justify-content: center">04</span></div><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">Deploy &amp; support</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5468">Launch on managed servers, then continuous improvement.</p></div>
+</div>
+</section>
+
+<section style="background: #0F1B2D; color: #F6F4EE">
+<div class="rv" style="max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #D9B653">06 — engagement</p>
+<h2 class="h2" style="margin: 0 0 44px; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em">Choose how we work together.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<div style="border: 1px solid #2E3D58; border-radius: 18px; padding: 34px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">project</span><h3 style="margin: 0; font-size: 24px; font-weight: 800">Custom build</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #C9CFDA">A scoped website, app or system with a fixed plan and timeline.</p></div>
+<div style="border: 1px solid #D9B653; background: #142238; border-radius: 18px; padding: 34px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">retainer</span><h3 style="margin: 0; font-size: 24px; font-weight: 800">Monthly care</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #C9CFDA">Hosting, updates, fixes and ongoing features on one monthly plan.</p></div>
+<div style="border: 1px solid #2E3D58; border-radius: 18px; padding: 34px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">saas</span><h3 style="margin: 0; font-size: 24px; font-weight: 800">Subscription</h3><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #C9CFDA">Start today with Mihawk Dental or Mihawk Inventory — no build needed.</p></div>
+</div>
+</div>
+</section>
+
+<section id="h-faq" class="rv" style="max-width: 920px; margin: 0 auto; padding: clamp(72px, 9cqw, 116px) 32px">
+<p style="margin: 0 0 14px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #8A6A14">07 — faq</p>
+<h2 class="h2" style="margin: 0 0 40px; text-align: center; font-weight: 800; line-height: 1.06; letter-spacing: -0.03em">Questions, answered.</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<details style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 14px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 700">How long does a project take?<span class="pl" style="font-size: 26px; color: #8A6A14; font-weight: 400">+</span></summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #4A5468">It depends on scope. After our first call you get a written plan with a timeline before any work starts.</p></details>
+<details style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 14px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 700">Who owns the source code?<span class="pl" style="font-size: 26px; color: #8A6A14; font-weight: 400">+</span></summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #4A5468">For custom projects, you do — code and documentation are handed over to you.</p></details>
+<details style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 14px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 700">Do you support Arabic?<span class="pl" style="font-size: 26px; color: #8A6A14; font-weight: 400">+</span></summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #4A5468">Yes — Arabic and English with right-to-left layouts, from day one.</p></details>
+<details style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 14px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 700">What happens after launch?<span class="pl" style="font-size: 26px; color: #8A6A14; font-weight: 400">+</span></summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #4A5468">We host, monitor and maintain your product under a monthly care plan.</p></details>
+<details style="background: #FFFFFF; border: 1px solid #E2DDD0; border-radius: 14px; padding: 22px 26px"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 700">How do payments work?<span class="pl" style="font-size: 26px; color: #8A6A14; font-weight: 400">+</span></summary><p style="margin: 12px 0 0; font-size: 16px; line-height: 1.7; color: #4A5468">[Your payment terms — e.g. milestones for projects, monthly billing for care plans and SaaS.]</p></details>
+</div>
+</section>
+
+<section id="h-contact" style="max-width: 1280px; margin: 0 auto; padding: 0 32px clamp(72px, 9cqw, 116px)">
+<div style="position: relative; overflow: hidden; background: #D9B653; color: #0F1B2D; border-radius: 28px; padding: clamp(40px, 5cqw, 72px); display: flex; flex-wrap: wrap; gap: 48px">
+<svg style="position: absolute; right: -120px; top: -160px; width: 560px; height: 560px" viewBox="0 0 900 900" fill="none" aria-hidden="true"><path d="M120 820C160 460 420 200 820 150" stroke="#0F1B2D" stroke-opacity=".18" stroke-width="3"/><path d="M220 880C250 560 470 320 880 270" stroke="#0F1B2D" stroke-opacity=".12" stroke-width="2"/></svg>
+<div style="position: relative; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 class="h2" style="margin: 0; font-weight: 800; line-height: 1.04; letter-spacing: -0.03em">Have a project in mind? Let’s build it.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Free consultation · reply within one business day.</p>
+<a href="https://wa.me/[PHONE]" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; background: #0F1B2D; color: #F6F4EE; padding: 16px 24px; border-radius: 10px; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B653" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Chat on WhatsApp</a>
+<p style="margin: 6px 0 0; font-size: 15px; line-height: 1.8">[EMAIL]<br>[ADDRESS], Alexandria, Egypt<br>[WORKING DAYS &amp; HOURS]</p>
+</div>
+<form style="position: relative; flex: 1 1 440px; min-width: 0; background: #F6F4EE; border-radius: 18px; padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Name<input type="text" style="font: inherit; font-weight: 400; padding: 13px; border: 1px solid #CFC8B6; border-radius: 10px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Email<input type="email" style="font: inherit; font-weight: 400; padding: 13px; border: 1px solid #CFC8B6; border-radius: 10px; background: #FFFFFF"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Project type<select style="font: inherit; font-weight: 400; padding: 13px; border: 1px solid #CFC8B6; border-radius: 10px; background: #FFFFFF"><option>Web application</option><option>Mobile app</option><option>ERP / CRM</option><option>SaaS subscription</option><option>Other</option></select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 700">Tell us more<textarea rows="3" style="font: inherit; font-weight: 400; padding: 13px; border: 1px solid #CFC8B6; border-radius: 10px; background: #FFFFFF; resize: vertical"></textarea></label>
+<button type="button" style="grid-column: 1 / -1; background: #0F1B2D; color: #F6F4EE; border: 0; padding: 16px; border-radius: 10px; font: inherit; font-weight: 800; font-size: 16px; cursor: pointer">Send message</button>
+</form>
+</div>
+</section>
+
+<footer style="background: #0A1322; color: #9AA3B5">
+<div style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px"><div style="background: #F6F4EE; border-radius: 14px; padding: 14px 20px; align-self: flex-start"><img src="./assets/mihawk-logo-horizontal.png" alt="Mihawk Solutions" style="height: 48px; width: auto; display: block"></div><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D9B653">// sharp vision. smart solutions.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 64px; font-size: 15px; line-height: 2.1">
+<div style="display: flex; flex-direction: column"><strong style="color: #F6F4EE">Services</strong><a href="#h-services" style="color: #9AA3B5; text-decoration: none">Web &amp; mobile</a><a href="#h-services" style="color: #9AA3B5; text-decoration: none">ERP &amp; CRM</a><a href="#h-services" style="color: #9AA3B5; text-decoration: none">Cloud &amp; support</a></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #F6F4EE">Products</strong><a href="https://dental.mihawksolutions.com" style="color: #9AA3B5; text-decoration: none">Mihawk Dental</a><a href="https://inventory.mihawksolutions.com" style="color: #9AA3B5; text-decoration: none">Mihawk Inventory</a></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #F6F4EE">Company</strong><a href="#h-work" style="color: #9AA3B5; text-decoration: none">Work</a><a href="#h-process" style="color: #9AA3B5; text-decoration: none">Process</a><a href="#h-contact" style="color: #9AA3B5; text-decoration: none">Contact</a></div>
+</div>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 18px 32px 28px; border-top: 1px solid #1E2A40; font-size: 13px">© 2026 Mihawk Solutions. All rights reserved.</div>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "nameRequired": "Please enter your name.",
+  "nameShort": "Your name must be at least {nameMin} characters.",
+  "nameLong": "Your name must be at most {nameMax} characters.",
+  "emailRequired": "Please enter your email.",
+  "emailInvalid": "Please enter a valid email address.",
+  "projectTypesRequired": "Please choose at least one project type.",
+  "messageRequired": "Please tell us a little about your project.",
+  "messageShort": "Please write at least {messageMin} characters.",
+  "messageLong": "Please keep your message under {messageMax} characters."
+}

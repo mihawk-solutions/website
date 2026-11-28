@@ -1,0 +1,32 @@
+{
+  "services": {
+    "label": "01 — services",
+    "title": "Full-cycle software development, under one roof.",
+    "description": "From the first workshop to production servers — no hand-offs between agencies."
+  },
+  "why": {
+    "label": "02 — why mihawk",
+    "title": "Sharp vision.",
+    "accent": "Smart solutions."
+  },
+  "products": {
+    "label": "03 — products",
+    "title": "Our own SaaS — ready to use today."
+  },
+  "work": {
+    "label": "04 — selected work",
+    "title": "Projects we’re proud of."
+  },
+  "process": {
+    "label": "05 — process",
+    "title": "From idea to production in four sprints of clarity."
+  },
+  "engagement": {
+    "label": "06 — engagement",
+    "title": "Choose how we work together."
+  },
+  "faq": {
+    "label": "07 — faq",
+    "title": "Questions, answered."
+  }
+}

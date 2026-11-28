@@ -1,0 +1,20 @@
+{
+  "steps": {
+    "discover": {
+      "title": "Discover",
+      "description": "Workshops to define goals, scope, timeline and budget."
+    },
+    "design": {
+      "title": "Design",
+      "description": "Wireframes and clickable prototypes approved by you."
+    },
+    "develop": {
+      "title": "Develop",
+      "description": "Agile sprints with weekly demos and transparent progress."
+    },
+    "deploy": {
+      "title": "Deploy & support",
+      "description": "Launch on managed servers, then continuous improvement."
+    }
+  }
+}

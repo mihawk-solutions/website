@@ -1,0 +1,29 @@
+{
+  "tagline": "// sharp vision. smart solutions.",
+  "copyright": "© {year} {name}. All rights reserved.",
+  "columns": {
+    "services": {
+      "title": "Services",
+      "links": {
+        "web-mobile": "Web & mobile",
+        "erp-crm": "ERP & CRM",
+        "cloud-support": "Cloud & support"
+      }
+    },
+    "products": {
+      "title": "Products",
+      "links": {
+        "dental": "Mihawk Dental",
+        "inventory": "Mihawk Inventory"
+      }
+    },
+    "company": {
+      "title": "Company",
+      "links": {
+        "work": "Work",
+        "process": "Process",
+        "contact": "Contact"
+      }
+    }
+  }
+}

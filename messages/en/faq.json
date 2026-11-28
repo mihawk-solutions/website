@@ -1,0 +1,23 @@
+{
+  "items": {
+    "duration": {
+      "question": "How long does a project take?",
+      "answer": "It depends on scope. After our first call you get a written plan with a timeline before any work starts."
+    },
+    "ownership": {
+      "question": "Who owns the source code?",
+      "answer": "For custom projects, you do — code and documentation are handed over to you."
+    },
+    "arabic": {
+      "question": "Do you support Arabic?",
+      "answer": "Yes — Arabic and English with right-to-left layouts, from day one."
+    },
+    "after-launch": {
+      "question": "What happens after launch?",
+      "answer": "We host, monitor and maintain your product under a monthly care plan."
+    },
+    "payments": {
+      "question": "How do payments work?"
+    }
+  }
+}

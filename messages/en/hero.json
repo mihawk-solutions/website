@@ -1,0 +1,17 @@
+{
+  "eyebrow": "// software house · alexandria, egypt",
+  "headline": "We engineer software with a hawk’s <highlight>precision.</highlight>",
+  "description": "Custom web platforms, mobile apps and SaaS — designed, built, hosted and supported by one senior team that sees both the detail and the big picture.",
+  "primaryCta": "Book a free consultation →",
+  "secondaryCta": "See our work",
+  "capabilitiesLabel": "Capabilities",
+  "deployBadge": "Deployed to production",
+  "rtlBadge": "RTL ready · عربي",
+  "capabilities": {
+    "web": "Web",
+    "mobile": "Mobile",
+    "saas": "SaaS",
+    "erp-crm": "ERP / CRM",
+    "cloud": "Cloud"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nameRequired": "يرجى إدخال اسمك.",
+  "nameShort": "يجب ألا يقل اسمك عن {nameMin} حرفًا.",
+  "nameLong": "يجب ألا يزيد اسمك عن {nameMax} حرفًا.",
+  "emailRequired": "يرجى إدخال بريدك الإلكتروني.",
+  "emailInvalid": "يرجى إدخال بريد إلكتروني صحيح.",
+  "projectTypesRequired": "يرجى اختيار نوع مشروع واحد على الأقل.",
+  "messageRequired": "يرجى إخبارنا قليلًا عن مشروعك.",
+  "messageShort": "يرجى كتابة {messageMin} أحرف على الأقل.",
+  "messageLong": "يرجى ألا تتجاوز رسالتك {messageMax} حرف."
+}

@@ -1,0 +1,66 @@
+@utility section-y {
+  padding-block: clamp(4.5rem, 9vw, 7.25rem);
+}
+
+@utility section-pb {
+  padding-bottom: clamp(4.5rem, 9vw, 7.25rem);
+}
+
+/* Responsive auto-fit grid. Set the minimum column width with e.g. `[--min:300px]`. */
+@utility auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--min, 300px), 100%), 1fr));
+}
+
+/* Cut top-right corner (the "cut-corner card"); mirrored to the top-left on right-to-left pages. */
+@utility cut-corner {
+  --cut: 34px;
+  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+
+  /* Right-to-left pages cut the top-left corner instead. */
+  &:where([dir="rtl"], [dir="rtl"] *) {
+    clip-path: polygon(var(--cut) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut));
+  }
+}
+
+@utility dot-grid {
+  background-image: radial-gradient(var(--color-navy-dot) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+}
+
+/* Hover lift on cards; the movement is disabled under prefers-reduced-motion. */
+/* Hover lift for cards that are cut with clip-path. A box-shadow would be clipped away with the rest of the
+   element, so the shadow is a drop-shadow filter on a wrapper: it is drawn after the child is clipped and
+   follows the cut corner. Two layers (a tight contact shadow and a soft wide one) read as depth. */
+@utility card-lift-clipped {
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+
+  &:hover {
+    filter: drop-shadow(0 4px 6px color-mix(in srgb, var(--color-navy) 12%, transparent))
+      drop-shadow(0 18px 22px color-mix(in srgb, var(--color-navy) 22%, transparent));
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover {
+      transform: translateY(-4px);
+    }
+  }
+}
+
+@utility card-lift {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: var(--shadow-lift);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover {
+      transform: translateY(-4px);
+    }
+  }
+}
